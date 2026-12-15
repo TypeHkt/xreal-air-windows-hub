@@ -1,5 +1,7 @@
 # XREAL Air Windows Hub
 
+**English** | [简体中文](README.zh-CN.md)
+
 **A Nebula for Windows replacement, built specifically for XREAL Air (1st generation).**
 
 XREAL cancelled Nebula for Windows before it ever left beta, leaving Air owners on Windows with a plain mirrored display. This project brings back the spatial experience — designed for the original XREAL Air (also sold as Nreal Air), not for Air 2 / One series glasses.
