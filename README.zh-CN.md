@@ -20,6 +20,13 @@ Nebula for Windows 在走出 beta 前被取消。Beta 版 GPU 占用非常高、
 
 本项目只做一个组合——三联虚拟屏 + 完整 360° VR 播放，专为 Windows 上的初代 XREAL Air 打造——而不是支持很多种眼镜。
 
+## 性能
+
+在 AMD Radeon 780M 集成显卡上实测：
+
+- **8K VR 播放**：GPU 3D 占用从 80% 降到 **40%**
+- **三联虚拟屏**（3 × 1920×1080）：GPU 3D 占用 **20% 以内**
+
 ## 硬件要求
 
 - XREAL Air（一代，即 Nreal Air）
