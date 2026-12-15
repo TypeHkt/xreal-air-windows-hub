@@ -29,6 +29,11 @@ Nebula for Windows 在走出 beta 前被取消。Beta 版 GPU 占用非常高、
 
 画面流畅，没有撕裂。
 
+![设置界面](assets/settings.png)
+*启动设置：布局、弧形排列、防抖静止锁定与校准说明——全部可调，默认值开箱可用。*
+![运行时占用](assets/performance.png)
+*三联虚拟屏运行时（Radeon 780M 集显）：GPU 3D 占用仅 14%，CPU 6%。3-4-5 为三联虚拟屏，2 号为眼镜，1 号为实体主屏。*
+
 ## 硬件要求
 
 - XREAL Air（一代，即 Nreal Air）
