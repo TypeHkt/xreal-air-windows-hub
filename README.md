@@ -16,7 +16,7 @@ XREAL cancelled Nebula for Windows before it ever left beta, leaving Air owners 
 
 Nebula for Windows was cancelled before leaving beta. The beta build is heavy on the GPU, unstable, and suffers from visible screen tearing — hard to use as a daily spatial desktop. This project is a lightweight replacement focused on the original XREAL Air: triple virtual screens and 360° VR playback that run smoothly without hammering the GPU.
 
-Existing Windows options either target newer glasses (Air 2 / One / 1S), offer virtual screens without VR playback, or play VR180 only. This project covers both virtual screens and full 360° VR for the original Air on Windows.
+This project focuses on one combination — triple virtual screens and full 360° VR playback, built specifically for the original XREAL Air on Windows — rather than supporting many different glasses.
 
 ## Requirements
 
