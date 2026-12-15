@@ -20,6 +20,13 @@ Nebula for Windows was cancelled before leaving beta. The beta build is heavy on
 
 This project focuses on one combination — triple virtual screens and full 360° VR playback, built specifically for the original XREAL Air on Windows — rather than supporting many different glasses.
 
+## Performance
+
+Measured on an AMD Radeon 780M integrated GPU:
+
+- **8K VR playback**: GPU 3D utilization down from 80% to **40%**
+- **Triple virtual screens** (3 × 1920×1080): GPU 3D utilization **under 20%**
+
 ## Requirements
 
 - XREAL Air (1st generation, a.k.a. Nreal Air)
