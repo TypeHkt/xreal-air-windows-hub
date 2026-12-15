@@ -27,6 +27,8 @@ Nebula for Windows 在走出 beta 前被取消。Beta 版 GPU 占用非常高、
 - **8K VR 播放**：GPU 3D 占用从 80% 降到 **40%**
 - **三联虚拟屏**（3 × 1920×1080）：GPU 3D 占用 **20% 以内**
 
+画面流畅，没有撕裂。
+
 ## 硬件要求
 
 - XREAL Air（一代，即 Nreal Air）
