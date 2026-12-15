@@ -27,6 +27,8 @@ Measured on an AMD Radeon 780M integrated GPU:
 - **8K VR playback**: GPU 3D utilization down from 80% to **40%**
 - **Triple virtual screens** (3 × 1920×1080): GPU 3D utilization **under 20%**
 
+Playback is smooth with no screen tearing.
+
 ## Requirements
 
 - XREAL Air (1st generation, a.k.a. Nreal Air)
