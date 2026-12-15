@@ -29,7 +29,7 @@ Measured on an AMD Radeon 780M integrated GPU:
 
 Playback is smooth with no screen tearing.
 
-![Settings](assets/settings.png)
+![Settings](assets/settings-en.png)
 *Startup settings: layout, arc arrangement, anti-jitter still-lock and calibration guidance — everything is configurable, sensible defaults included.*
 ![Runtime](assets/performance.png)
 *Running triple virtual screens on a Radeon 780M iGPU: GPU 3D at just 14%, CPU 6%. Displays 3-4-5 are the virtual screens, 2 is the glasses, 1 is the physical monitor.*
