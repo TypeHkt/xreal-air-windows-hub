@@ -1,0 +1,24 @@
+XREAL Air Virtual Multi-Screen (Binary Release)
+Copyright (c) 2026 Project Author. All Rights Reserved.
+
+1. Grant of License
+   This software is provided solely in executable binary form for free,
+   personal, non-commercial use on Windows with XREAL Air (1st gen) glasses.
+
+2. Restrictions
+   Without prior written permission from the copyright holder, you may NOT:
+   - Reverse engineer, decompile, disassemble, or attempt to derive source code
+     or shader source from the binaries;
+   - Modify, patch, repackage, redistribute, sublicense, rent, or sell this
+     software or any derivative work based on it;
+   - Remove or alter any copyright or proprietary notices.
+
+3. Third-Party Components
+   Virtual display creation requires Parsec Virtual Display Driver (VDD)
+   0.45.0.0, which is NOT bundled in this package and must be installed
+   separately by the user under its own license terms.
+
+4. Disclaimer of Warranty
+   This software is provided "AS IS", without warranty of any kind, express
+   or implied. In no event shall the author be liable for any claim, damages,
+   or other liability arising from the use of this software.
